@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>豪萨语问答 · 答案修正实验</title><link rel="stylesheet" href="/style.css">
+<header><div><strong><i>H</i> 豪萨语问答研究</strong><nav><button id="single">单题分析</button><button id="custom">自定义试验</button><button id="results">实验对比</button></nav><span id="online">正在连接</span></div></header>
+<main><div class="line"><span>上游检索和生成来自第五轮归档，本机实时计算答案采纳决策</span><select id="branch" aria-label="分支"><option value="assisted">翻译辅助</option><option value="filtered">无翻译</option></select></div>
+<div id="error" role="alert"></div>
+<section id="one">
+<div class="line tools"><form id="search">题号 <input id="num" type="number" min="1" max="900" value="129" required aria-label="题号"><button>载入</button></form><div id="examples"></div></div>
+<div class="cols"><div><article><small id="qid"></small><h2 id="question"></h2><div id="options"></div></article>
+<article><div class="line"><h3>英文检索证据</h3><small id="retrieval"></small></div><div id="docs"></div></article></div>
+<div><article id="answers"></article><article><div class="line"><h3>采纳决策</h3><button class="go" id="run">运行决策</button></div><div id="decision">运行后可对照两种策略。</div>
+<div class="line"><button id="reveal" disabled>查看参考答案</button><b id="gold"></b></div></article></div></div></section>
+<section id="two" hidden><div class="line"><h2>自定义候选与证据</h2><button id="reset">恢复合成样例</button></div><p>合成样例或手动输入 · 分数由用户指定。仅做决策，不重新检索或生成。全量演示模型的输出不计入实验。</p>
+<div class="cols"><article id="editor"></article><div><article id="editdocs"></article><article><div class="line"><h3>试验结果</h3><button class="go" id="compute">重新计算</button></div><div id="computed"></div></article></div></div></section>
+<section id="three" hidden><div class="line"><h2>折外结果 <small id="version"></small></h2><small>按文章来源分组 · 外层 5 折 / 内层 4 折</small></div><article id="summary"></article>
+<article><div class="line"><h3>追溯单题</h3><div><select id="method" aria-label="方法"></select> <select id="kind" aria-label="结果类型"><option value="loss">改错</option><option value="gain">改对</option><option value="other">错改错</option><option value="wrong">所有错题</option><option value="same">未换项</option></select></div></div><div id="links"></div></article></section>
+<footer>BELEBELE　/　HAU_LATN　 ·　倾向分仅用于比较两个候选，不代表答案正确率。</footer></main><script src="/app.js"></script></html>
+
