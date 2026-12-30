@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+.vscode/
+*.log
+*.zip
+*.gz
+*.jsonl
+*.doc*
+*.mp4
+*.pdf
+local/
+data/
+runs/
